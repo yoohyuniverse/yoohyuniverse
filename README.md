@@ -1,7 +1,7 @@
 <!-- YOOHYUNIVERSE | Infinite space. Infinite ideas. | Trophy layout -->
 <div align="center">
   <img src="./assets/universe-banner.png" width="100%" alt="YOOHYUN — Infinite space. Infinite ideas."/>
-  <h3>데이터로 문제를 이해하고, 코드로 가능성을 확장하는 개발자</h3>
+  <h3>나만의 우주를 한 줄의 코드씩 확장하고 있습니다.</h3>
   <p><sub>Industrial Engineering · Python · Data &amp; AI · Software Development</sub></p>
   <a href="mailto:yoohyun0830@gmail.com"><img src="https://img.shields.io/badge/Email-51468A?style=flat-square&amp;logo=gmail&amp;logoColor=white" alt="Email"/></a>
 </div>
